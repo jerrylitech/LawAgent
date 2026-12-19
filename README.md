@@ -21,4 +21,4 @@ summary. It is a review aid, not legal advice.
 2. Every flag points to the clause and the playbook rule it breaks.
 3. Documents stay inside the tenant boundary; access is audited.
 
-Project page: <https://0x0addc001.github.io/LawAgent/>
+Project page: <https://jerrylitech.github.io/LawAgent/>
